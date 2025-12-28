@@ -1,0 +1,25 @@
+Politique de Confidentialité - ChatGPT Math to Word
+
+Dernière mise à jour : 28/12/2025
+
+1. Collecte de données L'extension "ChatGPT Math to Word" a été conçue pour respecter votre vie privée. Nous ne collectons, ne stockons ni ne vendons aucune de vos données personnelles, historiques de navigation ou conversations ChatGPT.
+
+2. Traitement des données locales L'extension analyse le contenu de la page active (ChatGPT) uniquement lorsque vous l'utilisez pour détecter les formules mathématiques (KaTeX/LaTeX). Ce traitement se fait localement sur votre navigateur. Aucune donnée de conversation n'est envoyée vers nos serveurs.
+
+3. Services Tiers (Gumroad) Pour gérer les licences "Premium", cette extension communique avec l'API de Gumroad. Lorsque vous activez une clé de licence :
+
+La clé de licence est envoyée de manière sécurisée (HTTPS) aux serveurs de Gumroad pour vérification.
+
+Aucune autre information personnelle n'est transmise par l'extension.
+
+Le statut de votre licence est stocké localement dans votre navigateur via chrome.storage pour éviter de vous redemander la clé.
+
+4. Permissions
+
+ActiveTab / Scripting : Nécessaire pour insérer le bouton de conversion à côté des formules mathématiques sur la page ChatGPT.
+
+Storage : Nécessaire pour sauvegarder votre clé de licence et vos préférences (compteur d'utilisation journalier).
+
+Host Permissions (Gumroad) : Nécessaire pour vérifier la validité de votre achat.
+
+5. Contact Pour toute question concernant cette politique, vous pouvez nous contacter à : maelannpenhard@gmail.com
