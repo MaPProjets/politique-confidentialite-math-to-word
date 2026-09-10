@@ -1,25 +1,72 @@
-Politique de Confidentialité - ChatGPT Math to Word
+# Politique de Confidentialité — Math to Word
 
-Dernière mise à jour : 28/12/2025
+**Dernière mise à jour :** 10/09/2026
 
-1. Collecte de données L'extension "ChatGPT Math to Word" a été conçue pour respecter votre vie privée. Nous ne collectons, ne stockons ni ne vendons aucune de vos données personnelles, historiques de navigation ou conversations ChatGPT.
+## 1. Ce que l'extension ne fait pas
 
-2. Traitement des données locales L'extension analyse le contenu de la page active (ChatGPT) uniquement lorsque vous l'utilisez pour détecter les formules mathématiques (KaTeX/LaTeX). Ce traitement se fait localement sur votre navigateur. Aucune donnée de conversation n'est envoyée vers nos serveurs.
+Math to Word ne suit pas votre navigation, ne conserve aucun historique des
+pages que vous consultez, et n'envoie à aucun serveur le contenu des pages que
+vous ouvrez. Vos conversations avec un assistant, vos documents et vos notes
+ne sont ni lus à des fins de collecte, ni transmis, ni revendus.
 
-3. Services Tiers (Gumroad) Pour gérer les licences "Premium", cette extension communique avec l'API de Gumroad. Lorsque vous activez une clé de licence :
+## 2. La conversion se fait dans votre navigateur
 
-La clé de licence est envoyée de manière sécurisée (HTTPS) aux serveurs de Gumroad pour vérification.
+Lorsque vous survolez une formule, l'extension en lit la source — le code
+LaTeX ou le MathML que la page contient déjà — et la dépose dans votre
+presse-papiers au format que Microsoft Word comprend.
 
-Aucune autre information personnelle n'est transmise par l'extension.
+**Cette opération est entièrement locale.** La formule ne transite par aucun
+serveur, ni le nôtre ni celui d'un tiers.
 
-Le statut de votre licence est stocké localement dans votre navigateur via chrome.storage pour éviter de vous redemander la clé.
+L'extension s'exécute sur toutes les pages, parce qu'une formule peut se
+trouver n'importe où : un assistant, un cours en ligne, une encyclopédie, un
+article scientifique. Mais elle ne fait rien tant que votre curseur ne survole
+pas une formule. Sur une page qui n'en contient pas, elle ne parcourt rien et
+n'injecte rien.
 
-4. Permissions
+## 3. Ce qui est conservé dans votre navigateur
 
-ActiveTab / Scripting : Nécessaire pour insérer le bouton de conversion à côté des formules mathématiques sur la page ChatGPT.
+- **Un compteur de conversions et sa date**, pour appliquer la limite
+  quotidienne de la version gratuite.
+- **L'état de votre licence**, si vous avez acheté la version illimitée.
+- **Les informations de compte renvoyées par notre prestataire de paiement**,
+  dont votre adresse de courriel, ainsi qu'un identifiant technique
+  d'installation.
 
-Storage : Nécessaire pour sauvegarder votre clé de licence et vos préférences (compteur d'utilisation journalier).
+Ces éléments sont stockés par Chrome au moyen de `chrome.storage.sync`. Si
+vous avez activé la synchronisation de Chrome, ils suivent votre compte Google
+d'un appareil à l'autre. Désinstaller l'extension les supprime.
 
-Host Permissions (Gumroad) : Nécessaire pour vérifier la validité de votre achat.
+## 4. Le paiement
 
-5. Contact Pour toute question concernant cette politique, vous pouvez nous contacter à : maelannpenhard@gmail.com
+Le paiement est traité par **ExtensionPay**, qui s'appuie sur **Stripe**.
+
+Lorsque vous achetez la version illimitée, vous communiquez votre adresse de
+courriel et vos informations de paiement **directement à Stripe**, sur sa
+propre page. Ces informations ne transitent jamais par l'extension, et nous
+n'y avons à aucun moment accès. Aucun numéro de carte n'est vu, reçu ni
+conservé par Math to Word.
+
+L'extension interroge ExtensionPay pour savoir si votre licence est active.
+Cette requête est la **seule** communication réseau que l'extension établit.
+
+## 5. Permissions demandées, et pourquoi
+
+- **`storage`** — conserver le compteur quotidien et l'état de votre licence.
+- **Accès à `extensionpay.com`** — vérifier si votre licence est active et
+  ouvrir la page de paiement. Aucun autre domaine n'est contacté.
+- **Exécution sur toutes les pages** — les formules mathématiques peuvent se
+  trouver sur n'importe quel site. L'extension y attend simplement que votre
+  curseur survole une formule ; elle ne lit que la source de cette formule, et
+  ne transmet rien.
+
+## 6. Ce que nous ne faisons pas de vos données
+
+Nous ne vendons ni ne transférons vos données à des tiers. Nous ne les
+utilisons à aucune fin étrangère au fonctionnement de l'extension. Elles ne
+servent en aucun cas à évaluer une solvabilité ou à des fins de crédit.
+
+## 7. Contact
+
+Pour toute question relative à cette politique, ou pour toute demande
+concernant vos données : **maelannpenhard@gmail.com**
