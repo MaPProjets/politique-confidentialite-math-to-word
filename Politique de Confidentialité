@@ -1,13 +1,13 @@
 # Politique de Confidentialité — Math to Word
 
-**Dernière mise à jour :** 10/09/2026
+**Dernière mise à jour :** 08/12/2026
 
 ## 1. Ce que l'extension ne fait pas
 
 Math to Word ne suit pas votre navigation, ne conserve aucun historique des
 pages que vous consultez, et n'envoie à aucun serveur le contenu des pages que
-vous ouvrez. Vos conversations avec un assistant, vos documents et vos notes
-ne sont ni lus à des fins de collecte, ni transmis, ni revendus.
+vous ouvrez. Vos conversations avec un assistant, vos documents, vos formules
+et vos notes ne sont ni lus à des fins de collecte, ni transmis, ni revendus.
 
 ## 2. La conversion se fait dans votre navigateur
 
@@ -28,16 +28,42 @@ n'injecte rien.
 
 - **Un compteur de conversions et sa date**, pour appliquer la limite
   quotidienne de la version gratuite.
+- **La date d'installation**, pour l'essai illimité de 7 jours offert aux
+  nouvelles installations.
 - **L'état de votre licence**, si vous avez acheté la version illimitée.
 - **Les informations de compte renvoyées par notre prestataire de paiement**,
   dont votre adresse de courriel, ainsi qu'un identifiant technique
   d'installation.
+- **Un identifiant anonyme de mesure**, tiré au hasard (voir la section 4).
 
-Ces éléments sont stockés par Chrome au moyen de `chrome.storage.sync`. Si
-vous avez activé la synchronisation de Chrome, ils suivent votre compte Google
-d'un appareil à l'autre. Désinstaller l'extension les supprime.
+Ces éléments sont stockés par Chrome au moyen de `chrome.storage`. Si vous avez
+activé la synchronisation de Chrome, le compteur, la date d'installation et
+l'état de licence suivent votre compte Google d'un appareil à l'autre ;
+l'identifiant de mesure, lui, reste sur l'appareil. Désinstaller l'extension
+les supprime.
 
-## 4. Le paiement
+## 4. Statistiques anonymes d'utilisation
+
+Pour comprendre comment l'extension est utilisée et améliorer l'offre,
+l'extension envoie à **Google Analytics** des statistiques anonymes sur
+quelques moments précis :
+
+- l'installation, et le début ou la fin de l'essai illimité ;
+- une conversion effectuée (sans la formule), avec le type d'offre en cours
+  (gratuite, essai ou illimitée), le type de source (LaTeX ou MathML) et,
+  pour l'équation d'essai de la page de bienvenue, la mention de cette page ;
+- l'affichage de la limite quotidienne, l'ouverture de la fenêtre de
+  l'extension, un clic sur un bouton d'achat ou de connexion, un paiement
+  confirmé.
+
+Chaque envoi contient **uniquement** le nom de cet événement, ces quelques
+valeurs, la version de l'extension et un identifiant d'installation tiré au
+hasard, sans lien avec votre identité, votre compte Google ou votre adresse de
+courriel. **Aucun contenu de page, aucune formule, aucune adresse de site et
+aucune donnée personnelle ne sont transmis.** Ces statistiques ne sont ni
+vendues ni utilisées à des fins publicitaires.
+
+## 5. Le paiement
 
 Le paiement est traité par **ExtensionPay**, qui s'appuie sur **Stripe**.
 
@@ -48,25 +74,33 @@ n'y avons à aucun moment accès. Aucun numéro de carte n'est vu, reçu ni
 conservé par Math to Word.
 
 L'extension interroge ExtensionPay pour savoir si votre licence est active.
-Cette requête est la **seule** communication réseau que l'extension établit.
+Avec les statistiques anonymes de la section 4, ce sont les **deux seules**
+communications réseau que l'extension établit.
 
-## 5. Permissions demandées, et pourquoi
+## 6. Permissions demandées, et pourquoi
 
-- **`storage`** — conserver le compteur quotidien et l'état de votre licence.
+- **`storage`** — conserver le compteur quotidien, la date d'installation et
+  l'état de votre licence.
 - **Accès à `extensionpay.com`** — vérifier si votre licence est active et
-  ouvrir la page de paiement. Aucun autre domaine n'est contacté.
+  ouvrir la page de paiement.
 - **Exécution sur toutes les pages** — les formules mathématiques peuvent se
   trouver sur n'importe quel site. L'extension y attend simplement que votre
   curseur survole une formule ; elle ne lit que la source de cette formule, et
   ne transmet rien.
 
-## 6. Ce que nous ne faisons pas de vos données
+Les statistiques anonymes sont envoyées à `google-analytics.com` sans
+permission supplémentaire : elles ne lisent aucune réponse et n'accèdent à
+aucune page.
 
-Nous ne vendons ni ne transférons vos données à des tiers. Nous ne les
-utilisons à aucune fin étrangère au fonctionnement de l'extension. Elles ne
+## 7. Ce que nous ne faisons pas de vos données
+
+Nous ne vendons ni ne transférons vos données à des tiers, en dehors des
+prestataires cités ci-dessus pour le paiement (ExtensionPay, Stripe) et les
+statistiques anonymes (Google Analytics). Nous ne les utilisons à aucune fin
+étrangère au fonctionnement et à l'amélioration de l'extension. Elles ne
 servent en aucun cas à évaluer une solvabilité ou à des fins de crédit.
 
-## 7. Contact
+## 8. Contact
 
 Pour toute question relative à cette politique, ou pour toute demande
 concernant vos données : **mp.nexto2000@gmail.com**
